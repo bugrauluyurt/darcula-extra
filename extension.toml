@@ -1,0 +1,7 @@
+id = "darcula-extra"
+name = "Darcula Extra"
+version = "0.0.1"
+schema_version = 1
+authors = ["Bugra Uluyurt <bugra.u@gmail.com>"]
+description = "Jetbrains Darcula theme with extra features"
+repository = "https://github.com/bugrauluyurt/darcula-extra"
